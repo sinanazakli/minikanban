@@ -6,8 +6,6 @@ This document describes how AI tools are used in the Mini Ticket Board project a
 
 ## 1. Tools
 
-The exact tools may vary depending on Bootcamp requirements, but a typical setup can include:
-
 1. **GitHub Copilot (VS Code Extension)**
    - Type: IDE extension / AI pair programmer.
    - Purpose:
@@ -15,17 +13,6 @@ The exact tools may vary depending on Bootcamp requirements, but a typical setup
      - Generating React components.
      - Suggesting TypeScript typings.
      - Small refactors.
-
-2. **Codex CLI or Gemini CLI**
-   - Type: CLI-based coding agent.
-   - Purpose:
-     - Generating larger code blocks (e.g., Express routes, Prisma models).
-     - Explaining error messages.
-     - Creating scripts (e.g., `setup.sh`).
-
-Additional tools (e.g. Claude Code, other IDE agents) can be added and documented here.
-
----
 
 ## 2. Project Goal (for AI Agents)
 
